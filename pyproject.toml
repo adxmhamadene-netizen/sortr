@@ -1,0 +1,17 @@
+[project]
+name = "sortr"
+version = "0.1.0"
+description = "Sort files into folders by course keywords like DSC190"
+readme = "README.md"
+authors = [
+    { name = "adxmhamadene-netizen", email = "adxm.hamadene@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+sortr = "sortr:main"
+
+[build-system]
+requires = ["uv_build>=0.11.29,<0.12.0"]
+build-backend = "uv_build"
